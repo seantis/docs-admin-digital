@@ -10,6 +10,69 @@ description: Aktuelle Änderungen und neue Funktionen von admin.digital
 
 ---
 
+## 2026.63
+*Veröffentlicht am 23.11.2026*
+### Neuerungen
+#### ElectionDay
+- Verständlichere Fehlermeldung, wenn eine Zeile in einer CSV-Datei zu wenige Werte enthält
+
+### Behobene Fehler
+#### Allgemein
+- Fehler beim Annehmen von Reservationen behoben
+
+---
+
+## 2026.62
+*Veröffentlicht am 19.11.2026*
+### Neuerungen
+#### Feriennet
+- Admins können das Teilen von Kontaktdaten neu ganz deaktivieren
+- Option zum Teilen von Kontaktdaten im Benutzerprofil weiter nach oben verschoben
+- Texte zum Teilen von Kontaktdaten überarbeitet
+
+---
+
+## 2026.61
+*Veröffentlicht am 19.11.2026*
+### Neuerungen
+#### Allgemein
+- Neue Form für die Bilder von Parlamentsmitgliedern
+
+#### Feriennet
+- Die Nutzungsbedingungen müssen neu einmal pro Zeitraum akzeptiert werden
+
+### Behobene Fehler
+#### Feriennet
+- QR-Rechnungen enthalten neu eine strukturierte Empfängeradresse (Strasse, PLZ, Ort), damit Banken sie nach den aktuellen Vorgaben nicht mehr ablehnen. Das gilt auch für das Übersetzerverzeichnis.
+
+---
+
+## 2026.60
+*Veröffentlicht am 18.11.2026*
+### Neuerungen
+#### Allgemein
+- Änderungsprotokoll (Audit Trail) neu auch für Benutzer verfügbar
+
+#### Winterthur
+- Weiterleitungs-URL als Parameter für Verzeichnisse hinzugefügt
+
+---
+
+## 2026.59
+*Veröffentlicht am 13.11.2026*
+### Neuerungen
+#### Feriennet
+- Bedarfsbeschreibungen werden neu in der Helferansicht der Angebote angezeigt
+
+### Behobene Fehler
+#### Allgemein
+- Button «Export» umbenannt
+
+#### Winterthur
+- Filter bei Verzeichnissen und Veranstaltungen an den Seitenanfang verschoben
+
+---
+
 ## 2026.58
 *Veröffentlicht am 09.11.2026*
 
