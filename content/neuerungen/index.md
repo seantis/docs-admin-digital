@@ -10,6 +10,26 @@ description: Aktuelle Änderungen und neue Funktionen von admin.digital
 
 ---
 
+## 2026.64
+*Veröffentlicht am 26.11.2026*
+
+### Neuerungen
+#### Allgemein
+- Suche innerhalb einzelner Verzeichnisse für alle Organisationen verfügbar (bisher nur Winterthur)
+- Weitere Preismodelle für Reservationen hinzugefügt
+- Reservationssperren werden im iCal-Abonnement der Belegung angezeigt
+
+### Behobene Fehler
+#### Allgemein
+- Stabilität verbessert, wenn mehrere Preismodelle gleichzeitig aktiv sind
+- Möglicher Absturz bei internen Reservationen über «Finde deinen Platz» behoben
+- Fehlerhafte Verarbeitung von Sperrungen mit einem Kontingent grösser als 1 behoben
+
+#### Feriennet
+- Fehler bei der Empfängeradresse der QR-Rechnung wird schon beim Speichern der Einstellungen angezeigt, nicht erst beim Erstellen der Rechnung
+
+---
+
 ## 2026.63
 *Veröffentlicht am 23.11.2026*
 ### Neuerungen
