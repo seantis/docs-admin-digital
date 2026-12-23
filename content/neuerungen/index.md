@@ -10,6 +10,190 @@ description: Aktuelle Änderungen und neue Funktionen von admin.digital
 
 ---
 
+## 2026.71
+*Veröffentlicht am 23.12.2026*
+
+### Neuerungen
+
+#### Feriennet
+- Formularfelder mit Formcode in den Feriennet-Einstellungen konfigurierbar
+
+### Behobene Fehler
+
+#### Allgemein
+- Zugriffsrechte für neuere Rollen wie «Supporter» vereinheitlicht
+- Fehlende Bedienelemente beim Bearbeiten von Veranstaltungen in eingebetteten Ansichten behoben
+- Automatisches Ausfüllen durch den Browser löst den Spamschutz in Formularen nicht mehr versehentlich aus
+- Umgang mit leeren Links bei Sitzungen korrigiert
+
+---
+
+## 2026.70
+*Veröffentlicht am 22.12.2026*
+
+### Neuerungen
+
+#### Allgemein
+- Kleinerer Link zu den Öffnungszeiten, neu mit Symbol
+- Angepasster Inhaltstitel bei politischen Geschäften
+
+#### Agency
+- Porträtbilder für Personen möglich
+
+#### ElectionDay
+- Neuer Suchfilter im Archiv
+
+#### Swissvotes
+- Webanalyse von Matomo auf Plausible umgestellt
+
+### Behobene Fehler
+
+#### Allgemein
+- Korrigierte Anzeige der Kontaktinformationen in der Seitenleiste
+- Verbesserte Darstellung der Filterformulare
+- Aktualisierte Preisschemas für Horw   
+
+#### ElectionDay
+- Fehlende Kennungen für Auslandschweizer Stimmberechtigte (TG, BS) ergänzt, inklusive Warnung bei nicht erfassten Kennungen
+- Korrigierter eCH-Import der Vornamen von Kandidierenden (betraf BS)
+
+---
+
+## 2026.69
+*Veröffentlicht am 17.12.2026*
+
+### Neuerungen
+
+#### Allgemein
+- Änderungen an Veranstaltungen werden neu im Änderungsprotokoll erfasst
+- Filter-Links in den meisten öffentlichen Ansichten durch ein Filterformular ersetzt
+
+#### Feriennet
+- Filter-Links durch ein Filterformular ersetzt
+
+### Behobene Fehler
+
+#### Allgemein
+- Unveröffentlichte Inhalte waren für Mitglieder teilweise zugänglich
+- Monats- und Wochentagsnamen in der Datumsauswahl wurden auf Englisch angezeigt
+
+#### PAS
+- Beim Bearbeiten von Anwesenheiten konnte die Buchung versehentlich einer anderen Person zugewiesen werden
+- Ausrichtung der Checkboxen für Parlamentsmitglieder in allen Formularen korrigiert
+- Sammelbearbeitung von Plenumssitzungen breiter dargestellt
+- Sammelbearbeitung von Kommissionen nach Nachname sortiert
+
+---
+
+## 2026.68
+*Veröffentlicht am 11.12.2026*
+
+### Behobene Fehler
+
+#### ElectionDay
+- Verständliche Fehlermeldung statt Absturz bei fehlerhaften Kandidierendendaten im Import von verbundenen Wahlen
+
+---
+
+## 2026.67
+*Veröffentlicht am 10.12.2026*
+
+### Neuerungen
+
+#### Allgemein
+- Bilder im Hochformat für Personen und Parlamentsmitglieder möglich, Seitenverhältnis bleibt erhalten
+- Neue parlamentarische Rollen hinzugefügt
+- Kurzprotokoll bei politischen Geschäften formatierbar und neu im Hauptbereich statt in der Seitenleiste
+- Robusterer Umgang mit sehr komplexen Suchanfragen
+
+### Behobene Fehler
+
+#### Allgemein
+- Zugriffsrechte beim Ticket-Verlauf verschärft
+- Kopieren und Einfügen von News, Themen und Newslettern zuverlässiger gemacht
+- Kopieren von Links und iFrames deaktiviert, da das Einfügen nicht richtig funktionierte
+
+#### ElectionDay
+- Absturz beim Import von Abstimmungen (eCH-0252) behoben, wenn diese unter einem neuen Datum erneut geliefert werden
+
+#### PAS
+- Ausrichtung der Checkboxen für Parlamentsmitglieder im Formular für Plenumssitzungen korrigiert
+- Einträge im PDF «Total Alle Parteien» nach Kommission gruppiert
+- Kommissionsmitgliedschaft am Sitzungsdatum wird neu auch bei Buchungen durch Admins geprüft
+
+---
+
+## 2026.66
+*Veröffentlicht am 04.12.2026*
+
+### Neuerungen
+
+#### Allgemein
+- Hinweistext zur Datensparsamkeit in den Einstellungen ergänzt
+- Hinweis für Admins beim Login, wenn keine Regelung zur Datensparsamkeit hinterlegt ist
+- Mehrere Dateien gleichzeitig bei Ticket-Notizen und im Ticket-Chat hochladbar
+
+#### PAS
+- Sortierbare Spalten in der Übersicht der Anwesenheiten
+- Auswahl der Plenumsmitglieder in fünf Spalten, sortiert nach Nachname
+- Excel-Export der Anwesenheiten für Kommissionspräsidien
+- Verständlichere Beschriftung der Checkbox zum Abschluss einer Kommission
+- Wirkungslose Checkbox «Abschluss» bei der Sammelbearbeitung von Plenumssitzungen entfernt
+- Nachträgliche Erfassung von Stunden für Mitglieder durch Kommissionspräsidien, auch für Mitglieder, die im laufenden Abrechnungslauf ausgetreten sind (mit Austrittsdatum gekennzeichnet)
+- Erfassung von Stellvertretungen des Präsidiums mit Präsidiumsansatz für Plenumssitzungen, Aktenstudium und Sitzungen interkantonaler Kommissionen (durch Admins)
+
+### Behobene Fehler
+
+#### Allgemein
+- Doppelte URL in Filter-Links entfernt
+- Fehler beim Aktualisieren von Rechnungspositionen in einigen Reservations-Tickets behoben
+- Fehlerhafter Gerätefilter bei der Abfrage von Exivo-Geräten behoben
+
+#### PAS
+- Sammel-PDF der Anwesenheiten nach Nachname sortiert
+
+---
+
+## 2026.65
+*Veröffentlicht am 02.12.2026*
+
+### Neuerungen
+
+#### Allgemein
+- Verzeichnisse: Link vom Eintrag zurück zum Verzeichnis hinzugefügt
+- Verzeichnisse: Kontaktangaben für das gesamte Verzeichnis erfassbar
+- Verzeichnisse: Fotoalbum hinzugefügt
+- Dormakaba-Anbindung auf neue Schnittstelle (resivo) umgestellt. Die Integration muss neu konfiguriert und die Komponenten neu verknüpft werden. Bestehende Daten werden nicht automatisch übernommen.
+- Reservationen: neue Einstellung, mit der Kunden bei nicht teilbaren Zeitfenstern ihre Ankunfts- und Abreisezeit angeben können (das Zeitfenster bleibt für andere gesperrt)
+- Anzeige des Ressourcentitels auf dem Ticket
+
+#### PAS
+- Warnung bei nicht vorhandener Personalnummer
+- Abschluss-E-Mails für ausgewählte Admins in den PAS-Einstellungen deaktivierbar
+
+### Behobene Fehler
+
+#### Allgemein
+- Verzeichnisse: korrigierte Darstellung im Akkordeon-Modus
+- Formulare: fehlende Übersetzung von Fehlermeldungen beim Hochladen mehrerer Dateien ergänzt
+- Formulare: korrigierte Anzeige von Auswahlfeldern
+- Verbessertes Erstellen und Bearbeiten von Verfügbarkeitszeiträumen
+- Chat entfernt
+
+#### Feriennet
+- Gelöschte Benutzer werden nun auch aus bestehenden Sitzungen abgemeldet
+- Private Angaben der Organisatoren (Notfallkontakt, Bankkonto, Begünstigte) aus der Angebotssuche entfernt
+- Gruppeneinladungen gelten nur noch für die zugehörige Durchführung
+- Helfereinsätze im Warenkorb folgen denselben Regeln wie die öffentliche Helferliste (z. B. keine Anmeldung nach Anmeldeschluss)
+- Private Inhalte für Organisatoren auch über die Schnittstelle (API) ausgeblendet
+- Zugriff von Organisatoren auf Tickets und Zahlungen eingeschränkt; Ticketdetails nur noch für Admins sichtbar
+
+#### PAS
+- Telefonnummern der Parlamentarier werden nun aus KUB importiert
+- Synchronisation an Änderung in KUB angepasst
+
+---
+
 ## 2026.64
 *Veröffentlicht am 26.11.2026*
 
